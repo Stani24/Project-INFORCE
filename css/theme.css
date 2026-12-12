@@ -1,0 +1,74 @@
+:root {
+    --base-color: #ebf2ea;
+    --text-color: #000000;
+    --section-color: #80add7;
+    --nav-color: #bf9d7a;
+    --filter-color: #0abda0;
+    --progress-color: cadetblue;
+    --progress-bar-color: aquamarine;
+    --refreshBtn-color: aquamarine;
+    --weatherText-color:#80add7;
+    --box-shadow:#ffffff;
+}
+
+body.darkmode {
+    --base-color: #423a36;
+    --text-color: #000000;
+    --section-color: #a15c38;
+    --nav-color: #bf9d7a;
+    --filter-color: #e27f0e;
+    --progress-color: rgb(255, 157, 28);
+    --progress-bar-color: rgb(226, 128, 0);
+    --refreshBtn-color: rgb(255, 157, 28);
+    --weatherText-color:#a15c38;
+    --box-shadow:#3a2716;
+}
+
+body {
+    background-color: var(--base-color);
+    color: var(--text-color);
+}
+
+.Navigaciq {
+    background-color: var(--nav-color);
+}
+
+#btnTheme {
+    background: transparent;
+    border: none;
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+#intro,
+#interesi,
+#Uchastie,
+#btnAdd {
+    background-color: var(--section-color);
+}
+#intro,
+#interesi,
+#Uchastie{
+    box-shadow: 10px 10px 20px var(--box-shadow),
+                -10px -10px 20px var(--box-shadow);
+}
+#btnActive,
+#btnDone,
+#btnAll {
+    background-color: var(--filter-color);
+}
+
+#progress {
+    background-color: var(--progress-color);
+}
+
+#bar {
+    background-color: var(--progress-bar-color);
+}
+#btnRefreshWeather {
+    background-color: var(--refreshBtn-color);
+    cursor: pointer;
+}
+#weatherText {
+    background-color: var(--weatherText-color);
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather in Smolyan</title>
+    <link rel="stylesheet" href="/css/theme.css">
+    <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+    <header>
+        <ul class="Navigaciq">
+            <li id="LichiDanni">
+                <a href="index.html#intro">
+                    Лично представяне
+                </a>
+            </li>
+
+            <li id="Plan">
+                <a href="index.html#Sekciq2">
+                    Интерактивен учебен план
+                </a>
+            </li>
+            <li id="weather">
+                <a href="weather.html">
+                    Времето в Смолян
+                </a>
+            </li>
+            <li id="quote">
+                <a href="WiseQuotes.html">
+                    Мъдри цитати
+                </a>
+            </li>
+            <li id="AI">
+                <a href="ai.html">
+                    AI
+                </a>
+            </li>
+            <li id="theme">
+                <button id="btnTheme" onclick="SwitchTheme">
+                    Тъмно
+                </button>
+            </li>
+        </ul>
+    </header>
+    <main>
+        <h1>Мъдър цитат</h1>
+        <button id="btnRefresh" onclick="fetchQuote()">Презареждане</button>
+        <h3 id="txtQuote"></h3>
+    </main>
+    <script src="/javascript/quotes.js"></script>
+    <script src="/javascript/theme.js"></script>
+</body>
+</html>

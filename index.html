@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моето портфолио</title>
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body>
+    
+    <header>
+        <ul class="Navigaciq">
+            <li id="LichiDanni">
+                <a href="#intro">
+                    Лично представяне
+                </a>
+            </li>
+
+            <li id="Plan">
+                <a href="index.html#Sekciq2">
+                    Интерактивен учебен план
+                </a>
+            </li>
+            <li id="weather">
+                <a href="weather.html">
+                    Времето в Смолян
+                </a>
+            </li>
+            <li id="quote">
+                <a href="WiseQuotes.html">
+                    Мъдри цитати
+                </a>
+            </li>
+            <li id="AI">
+                <a href="ai.html">
+                    AI
+                </a>
+            </li>
+            <li id="theme">
+                <button id="btnTheme" onclick="SwitchTheme">
+                    Тъмно
+                </button>
+            </li>
+        </ul>
+        <div class="sections">
+            <div id="intro">
+                <h3>
+                Здравейте, аз съм Станислав! Аз съм кандидат за стажантска програма.
+                </h3>
+            </div>
+
+            <div id="interesi">                               
+                <p>
+                    Моите интереси:
+                    <br>
+                    -Разработване на софтуерни приложение чрез езикa C#.
+                    <br>
+                    -Решаване на логически задачи.
+                    <br>
+                    -Желая да науча по-задълбочено създаването на уеб приложения.
+                </p>
+            </div>
+
+            <div id="Uchastie">                               
+                <p>
+                    Желая да участвам в стажа, защото искам да работя по истински проекти и искам да получа подкрепа от хора, които работят в този сектор.
+                </p>
+            </div>
+        </div>
+
+    </header>
+    <main>
+        <div id="Sekciq2">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all" id="btnAll">Всички</button>
+                <button class="filter-btn" data-filter="active" id="btnActive">Активни</button>
+                <button class="filter-btn" data-filter="completed" id="btnDone">Завършени</button>
+            </div>
+
+            <div class="UchebenPlan">
+                <div>
+                    <input type="text" id="txt">
+                    <button id="btnAdd" onclick="AddPlan">
+                        Добави
+                    </button>
+                </div>
+                <div class="Planove">
+                <ul id="goalsList"></ul>
+                </div>
+            </div>
+        </div>
+        <div id="progress">
+            <div id="bar"></div>
+            <h3 id="infoBar">
+                Общо цели: 0 | Завършени: 0 | Процент: 0%
+            </h3>
+        </div>
+    </main>
+    <script src="/javascript/theme.js"></script>
+    <script src="/javascript/goals.js"></script>
+</body>
+</html>

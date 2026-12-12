@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI препоръки за учебни цели</title>
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body>
+    <header>
+        <ul class="Navigaciq">
+            <li id="LichiDanni">
+                <a href="index.html#intro">
+                    Лично представяне
+                </a>
+            </li>
+
+            <li id="Plan">
+                <a href="index.html#Sekciq2">
+                    Интерактивен учебен план
+                </a>
+            </li>
+            <li id="weather">
+                <a href="weather.html">
+                    Времето в Смолян
+                </a>
+            </li>
+            <li id="quote">
+                <a href="WiseQuotes.html">
+                    Мъдри цитати
+                </a>
+            </li>
+            <li id="AI">
+                <a href="ai.html">
+                    AI
+                </a>
+            </li>
+            <li id="theme">
+                <button id="btnTheme" onclick="SwitchTheme">
+                    Тъмно
+                </button>
+            </li>
+        </ul>
+    </header>
+    <main class="ai-page">
+        <h1>AI препоръки за учебни цели</h1>
+
+        <form id="aiForm" class="ai-form">
+            <label for="topic">Тема</label>
+            <input id="topic" name="topic" type="text" maxlength="80" placeholder="напр. алгоритми" required>
+
+            <label for="level">Ниво</label>
+            <select id="level" name="level">
+                <option value="beginner">Начинаещ</option>
+                <option value="intermediate">Среден</option>
+                <option value="advanced">Напреднал</option>
+            </select>
+
+            <button id="btnSuggest" type="submit">Предложи цели</button>
+        </form>
+        <div id="aiResult" class="ai-result" aria-live="polite"></div>
+    </main>
+
+    <script src="/javascript/theme.js"></script>
+    <script src="/javascript/ai.js"></script>
+</body>
+</html>
