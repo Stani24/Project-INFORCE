@@ -1,6 +1,6 @@
 const txtQuote = document.getElementById("txtQuote");
 const btnRefresh = document.getElementById("btnRefresh");
-const url = "http://localhost:3000/api/quote";
+const url = "https://project-inforce.onrender.com/api/quote";
 
 async function fetchQuote() {
     try {

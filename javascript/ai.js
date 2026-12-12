@@ -34,7 +34,7 @@ aiForm.addEventListener("submit", async function(event) {
     aiResult.textContent = "AI подготвя вашите препоръки...";
 
     try {
-        const response = await fetch("http://localhost:3000/api/coach", {
+        const response = await fetch("https://project-inforce.onrender.com/api/coach", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
