@@ -1,4 +1,4 @@
-Проектна Документация
+Project documentation
 
 Setup
 1. Download or copy the project to your computer.
