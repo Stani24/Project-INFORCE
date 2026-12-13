@@ -1,5 +1,16 @@
-#btnRefresh, #txtQuote{
+#btnRefresh {
+    background-color: #bf9d7a;
+    color: black;
     border: none;
     border-radius: 20px;
-    
+    padding: 12px 25px;
+    cursor: pointer;
+}
+
+#txtQuote {
+    background-color: #80add7;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    padding: 20px;
 }
