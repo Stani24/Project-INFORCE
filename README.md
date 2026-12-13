@@ -2,6 +2,14 @@ Project documentation
 
 Setup
 Open the project using this URL: "https://stani24.github.io/Project-INFORCE/"
+OR
+1. Download or copy the project to your computer.
+2. Open the project folder in Visual Studio Code.
+3. Install the backend dependencies by opening a terminal in the backend folder and running npm install.
+4. Create a .env file inside the backend folder and add your Gemini API key:
+5. GEMINI_API_KEY=api_key_here
+6. Start the backend by running npm start inside the backend folder.
+7. Run `index.html` using VS Code Live Server (the AI and Wise Quotes features require the backend to be running).
 
 Structure
 - `index.html` – The base structure of the website, including a header, information cards, a text box, filters, a progress bar and a dynamic list of all the goals.
@@ -15,6 +23,7 @@ Structure
 - `javascript/ai.js` – Handles the AI form and displays the generated learning recommendations.
 - `backend/server.js` – Runs the Node.js server and handles requests to the external APIs and Gemini AI.
 - `backend/.env` – Stores the Gemini API key locally. It should not be uploaded to GitHub.
+This website uses Note.js for the backend
 
 Main Functions:
 - Goal management - Adds or deletes goals, with filtering posibilities.
@@ -65,3 +74,4 @@ Sources and Tools:
 3. AI usage
 -  AI was used to help optimize the mobile design (preventing overlaps), clear up bugs in localStorage initialization, validate goal values and the three default goals, createing the `backend/server.js` file, giving ideas how to implement the AI helper/learning assistant.
 4. The results were tested in the browser.
+
