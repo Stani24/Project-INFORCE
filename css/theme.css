@@ -9,11 +9,12 @@
     --refreshBtn-color: aquamarine;
     --weatherText-color:#80add7;
     --box-shadow:#ffffff;
+
 }
 
 body.darkmode {
     --base-color: #423a36;
-    --text-color: #000000;
+    --text-color: #ffffff;
     --section-color: #a15c38;
     --nav-color: #bf9d7a;
     --filter-color: #e27f0e;
@@ -27,6 +28,7 @@ body.darkmode {
 body {
     background-color: var(--base-color);
     color: var(--text-color);
+    
 }
 
 .Navigaciq {
@@ -51,6 +53,7 @@ body {
 #Uchastie{
     box-shadow: 10px 10px 20px var(--box-shadow),
                 -10px -10px 20px var(--box-shadow);
+    color: var(--text-color);
 }
 #btnActive,
 #btnDone,
@@ -71,4 +74,18 @@ body {
 }
 #weatherText {
     background-color: var(--weatherText-color);
+    color: var(--text-color);
+}
+#btnRefresh {
+    background-color: var(--refreshBtn-color);
+}
+#txtQuote{
+    color: var(--text-color);
+    background-color: var(--weatherText-color);
+}
+#level{
+    background-color: var(--refreshBtn-color);
+}
+#btnSuggest{
+    background-color: var(--refreshBtn-color);
 }
