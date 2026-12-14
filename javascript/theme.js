@@ -1,3 +1,17 @@
+const btn = document.getElementById("btnTheme");
+const intro = document.getElementById("intro");
+const interesi = document.getElementById("interesi");
+const Uchastie = document.getElementById("Uchastie");
+let textBox = document.getElementById("txt");
+const btnAdd = document.getElementById("btnAdd");
+let planove = document.getElementsByClassName("Planove");
+const btnFilter = document.getElementsByClassName("filter-btn");
+const btnActive = document.getElementById("btnActive");
+const btnDone = document.getElementById("btnDone");
+const btnAll = document.getElementById("btnAll");
+const progressBar = document.getElementById("bar");
+const progress = document.getElementById("progress");
+const infoBar = document.getElementById("infoBar");
 document.addEventListener("DOMContentLoaded",() => {
     let savedT = localStorage.getItem("Theme");
 if (savedT === "Light") {
