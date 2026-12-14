@@ -11,6 +11,7 @@ const btnDone = document.getElementById("btnDone");
 const btnAll = document.getElementById("btnAll");
 const progressBar = document.getElementById("bar");
 const progress = document.getElementById("progress");
+const infoBar = document.getElementById("infoBar");
 document.addEventListener("DOMContentLoaded",() => {
     const addedGoals = localStorage.getItem("Goals");
     if (addedGoals) {
